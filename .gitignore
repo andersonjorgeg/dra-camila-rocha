@@ -1,0 +1,15 @@
+# Dependências e build (não há, mas mantém o repo limpo)
+node_modules/
+dist/
+.vercel/
+.netlify/
+
+# Logs e temporários
+*.log
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp

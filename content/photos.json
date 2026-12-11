@@ -1,0 +1,89 @@
+{
+  "_note": "Fotos de exemplo do Unsplash. Crédito genérico ao Unsplash: a licença não exige atribuição, mas o hotlink é obrigatório. Ao usar as fotos reais da cliente, troque os alt/src/srcset no index.html e registre aqui o fotógrafo, o perfil e a URL da página da foto.",
+  "photos": [
+    {
+      "id": "1559839734-2b71ea197ec2",
+      "section": "hero",
+      "alt": "Dra. Camila Rocha sorrindo, de jaleco branco, em um consultório iluminado.",
+      "width": 900,
+      "src": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=900&q=80&fm=webp&fit=crop",
+      "page": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2",
+      "photographer": "Unsplash",
+      "profile": "https://unsplash.com"
+    },
+    {
+      "id": "1559839734-2b71ea197ec2",
+      "section": "sobre",
+      "alt": "Retrato de Dra. Camila Rocha, de jaleco branco, em um consultório iluminado.",
+      "width": 700,
+      "src": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=700&q=80&fm=webp&fit=crop",
+      "page": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2",
+      "photographer": "Unsplash",
+      "profile": "https://unsplash.com",
+      "note": "Mesma foto do hero, com recorte fechado, para a demo parecer a mesma pessoa."
+    },
+    {
+      "id": "1512621776951-a57141f2eefd",
+      "section": "servicos",
+      "alt": "Prato colorido com vegetais frescos sobre uma mesa clara.",
+      "width": 600,
+      "src": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600&q=80&fm=webp&fit=crop",
+      "page": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd",
+      "photographer": "Unsplash",
+      "profile": "https://unsplash.com"
+    },
+    {
+      "id": "1454165804606-c3d57bc86b40",
+      "section": "como-funciona",
+      "alt": "Consulta nutricional com caderno e notebook sobre a mesa.",
+      "width": 800,
+      "src": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&q=80&fm=webp&fit=crop",
+      "page": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40",
+      "photographer": "Unsplash",
+      "profile": "https://unsplash.com"
+    },
+    {
+      "id": "1501004318641-b39e6451bec6",
+      "section": "contato",
+      "alt": "",
+      "width": 1600,
+      "src": "https://images.unsplash.com/photo-1501004318641-b39e6451bec6?w=1600&q=80&fm=webp&fit=crop",
+      "page": "https://images.unsplash.com/photo-1501004318641-b39e6451bec6",
+      "photographer": "Unsplash",
+      "profile": "https://unsplash.com"
+    },
+    {
+      "id": "1494790108377-be9c29b29330",
+      "section": "depoimentos",
+      "alt": "",
+      "width": 120,
+      "src": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=120&h=120&fit=crop&crop=faces&q=80&fm=webp",
+      "page": "https://images.unsplash.com/photo-1494790108377-be9c29b29330",
+      "photographer": "Unsplash",
+      "profile": "https://unsplash.com",
+      "note": "Retrato ilustrativo da paciente fictícia Ana P."
+    },
+    {
+      "id": "1438761681033-6461ffad8d80",
+      "section": "depoimentos",
+      "alt": "",
+      "width": 120,
+      "src": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=120&h=120&fit=crop&crop=faces&q=80&fm=webp",
+      "page": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80",
+      "photographer": "Unsplash",
+      "profile": "https://unsplash.com",
+      "note": "Retrato ilustrativo da paciente fictícia Juliana M."
+    },
+    {
+      "id": "1544005313-94ddf0286df2",
+      "section": "depoimentos",
+      "alt": "",
+      "width": 120,
+      "src": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=120&h=120&fit=crop&crop=faces&q=80&fm=webp",
+      "page": "https://images.unsplash.com/photo-1544005313-94ddf0286df2",
+      "photographer": "Unsplash",
+      "profile": "https://unsplash.com",
+      "note": "Retrato ilustrativo da paciente fictícia Renata S."
+    }
+  ]
+}
